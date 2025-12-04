@@ -1,0 +1,132 @@
+
+.hero-section {
+   
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1740592909924-d66965a9debb?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    height: 100vh; 
+    margin-top: -80px; 
+    
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+
+.text-primary {
+    color: #0000FF !important;
+}
+
+
+.btn-primary {
+    background-color: #0000ca !important;
+    border-color: #0000ca !important;
+    color: #ffffff !important;
+    font-weight: 700;
+    text-shadow: 0px 1px 3px rgba(0,0,0,0.3); 
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0000ff !important; 
+    border-color: #0000ff !important;
+    transform: translateY(-2px); 
+}
+
+
+.cosmos-nav {
+    background-color: rgba(255, 255, 255, 0.85); 
+    backdrop-filter: blur(12px); 
+    
+    width: 90%;
+    max-width: 850px; 
+    margin: 20px auto; 
+    
+    
+    left: 0; 
+    right: 0;
+    
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    
+    padding: 10px 15px;
+}
+
+
+.cosmos-nav .nav-link {
+    font-size: 0.95rem;
+    color: #333 !important; 
+    transition: color 0.2s;
+}
+
+.cosmos-nav .nav-link:hover {
+    color: #0000FF !important; 
+}
+
+
+@media (max-width: 991px) {
+    .cosmos-nav {
+        width: 95%;
+        top: 10px;
+        padding: 10px 20px;
+        border-radius: 20px;
+    }
+    
+    .navbar-collapse {
+        background: white;
+        margin-top: 15px;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+}
+
+
+
+.card {
+    border: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+
+.custom-btn {
+    padding: 12px 40px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-glass {
+   
+    background: rgba(255, 255, 255, 0.514); 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+    
+  
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white !important;
+    font-weight: 600;
+    
+
+    transition: all 0.3s ease;
+}
+
+
+.btn-glass:hover {
+    background-color: #0000FF !important; 
+    border-color: #0000FF !important;
+    
+
+    box-shadow: 0 0 20px rgba(57, 136, 255, 0.6); 
+    
+    transform: translateY(-3px); 
+}
